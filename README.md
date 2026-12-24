@@ -36,7 +36,6 @@ See `backend/recap/fixtures/` for the game shape.
 - Claim detection is a fixed word list.
 
 ## Screenshots
-_To add: clean pass, flagged recap._
 ![Final score only](image.png)
 ![Missing Star Line](image-1.png)
 ![Full Box score](image-2.png)
